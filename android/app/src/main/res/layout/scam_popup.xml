@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:elevation="10dp"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠ Fake Bank SMS Detected!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#b00020"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/messageText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This SMS looks suspicious."
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/deleteBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete Message"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#b00020"/>
+
+    <Button
+        android:id="@+id/ignoreBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ignore"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
